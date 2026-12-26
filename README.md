@@ -11,6 +11,12 @@
 ![](https://nirzak-streak-stats.vercel.app/?user=erdm38&theme=transparent&hide_border=true)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=erdm38&theme=transparent&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
+## 📈 Contribution Analytics
+
+![GitHub activity and annual contribution calendar](./metrics.svg)
+
+![Programming language distribution](./metrics-languages.svg)
+
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
